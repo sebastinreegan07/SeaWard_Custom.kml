@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sea Ward – Custom Line</name>
+    <Style id="lineStyle">
+      <LineStyle><color>ff0000ff</color><width>4</width></LineStyle>
+    </Style>
+    <Placemark>
+      <name>Sea Ward Demo Line</name>
+      <styleUrl>#lineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -80.6618,37.8905,0
+          -80.6588,37.8940,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
